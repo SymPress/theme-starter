@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.4 — 2026-11-28
+
+- Update the locked Symfony components to 8.1.12 for the November 25 security advisories. Update Twig to 3.31.1 for its November security advisories.
+
 ## 1.3.3 — 2026-11-23
 
 - Update the asset toolchain: Tailwind CSS and `@tailwindcss/postcss` 4.3.5,

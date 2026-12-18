@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.5 — 2026-12-18
+
+- Update affected Symfony components in the lock file to 8.1.15. Update composer/installers to 2.4.0 in both locks.
+
 ## 1.3.4 — 2026-11-28
 
 - Update the locked Symfony components to 8.1.12 for the November 25 security advisories. Update Twig to 3.31.1 for its November security advisories.

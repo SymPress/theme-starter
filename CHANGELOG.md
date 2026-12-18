@@ -3,6 +3,7 @@
 ## 1.3.5 — 2026-12-18
 
 - Update affected Symfony components in the lock file to 8.1.15. Update composer/installers to 2.4.0 in both locks.
+- Refresh the asset build dependencies and pin css-what 8.1.0 for css-select 4.
 
 ## 1.3.4 — 2026-11-28
 

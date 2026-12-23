@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.6 — 2026-12-23
+
+- Require Twig 3.32.1 for its December 21 security advisories.
+- Pin css-select 7.0.0 and htmlparser2 12.0.0 for the error output of Webpack Encore, whose versions depend on a vulnerable domutils. Refresh postcss-selector-parser.
+
 ## 1.3.5 — 2026-12-18
 
 - Update affected Symfony components in the lock file to 8.1.15. Update composer/installers to 2.4.0 in both locks.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.7 — 2026-12-24
+
+- Update the asset build to webpack 5.114.2, PostCSS 8.5.35 and postcss-loader 8.2.2.
+- Update the locked SymPress packages to their current fixes, among them kernel 1.1.26, assets 1.3.1 and twig-bundle 1.3.7.
+
 ## 1.3.6 — 2026-12-23
 
 - Require Twig 3.32.1 for its December 21 security advisories.

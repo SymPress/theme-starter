@@ -28,7 +28,7 @@
     "postcss-loader": "^8.2.2",
     "tailwindcss": "4.3.5",
     "webpack": "5.114.2",
-    "webpack-cli": "7.3.1",
+    "webpack-cli": "7.3.3",
     "webpack-dev-server": "6.1.0"
   },
   "overrides": {
